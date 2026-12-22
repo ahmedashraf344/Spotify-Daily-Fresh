@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "playlists": [
     {
       "key": "english",
@@ -11,215 +11,215 @@
         "search": 40
       },
       "topArtists": [
-        "Vella Volt",
-        "A$AP Ferg",
         "MXTrk",
-        "Abdul Majeed Abdullah",
-        "Khesari Lal Yadav",
-        "Chris Brown",
-        "Micah Palace",
-        "Groove Armada"
+        "Casualty",
+        "Klash",
+        "Stray Kids",
+        "Soulja",
+        "Keke Palmer",
+        "LXNGVX",
+        "Nemzzz"
       ],
       "tracks": [
         {
-          "id": "6v2p6SNP7HMLlQThb7L20m",
-          "name": "Titanium Tint",
-          "artists": "Vella Volt"
-        },
-        {
-          "id": "11BIoKDpTJHX5mZt6p566h",
-          "name": "New Level (feat. Future)",
-          "artists": "A$AP Ferg, Future"
-        },
-        {
-          "id": "1pme6sKmgi6faqlP2Vp30v",
-          "name": "Don't Hide - Remix",
+          "id": "2orZCk5iyFzTn39UEWHHwX",
+          "name": "I Kissed a Girl - House Remix",
           "artists": "MXTrk"
         },
         {
-          "id": "12ZRDRSatwJO5hiV4rsHLS",
-          "name": "MitghayerAlai",
-          "artists": "Abdul Majeed Abdullah"
+          "id": "6S8BzxouOH9ij9h3IIhnJ8",
+          "name": "LOCK IN. (song wars freestyle.)",
+          "artists": "Casualty"
         },
         {
-          "id": "7GoENksd36YoAvnXymU3au",
-          "name": "Paatar Paatar Piyawa Ke - From \"Jaanam\"",
-          "artists": "Khesari Lal Yadav, Kalpana Patowary"
+          "id": "7paqmrCBmNEM6frYHCd8GL",
+          "name": "Armalat Al-Alpha",
+          "artists": "Klash"
         },
         {
-          "id": "1Jz1yhcPm1Yt6aoed3zact",
-          "name": "Go Crazy (Remix) (feat. Young Thug, Future, Lil Durk & Latto)",
-          "artists": "Chris Brown, Future, Latto, Young Thug, Lil Durk"
+          "id": "62xU1NllqWBCbkZFTXEqzF",
+          "name": "CEREMONY",
+          "artists": "Stray Kids"
         },
         {
-          "id": "6IHieEYYI6rLVrHYoda4Sg",
-          "name": "2009",
-          "artists": "Micah Palace"
+          "id": "1Eb7vspAiXYvlwtFCTY0JK",
+          "name": "Donia",
+          "artists": "Soulja"
         },
         {
-          "id": "2yWyFT6bW1Rd9cjVvYi4v8",
-          "name": "Superstylin'",
-          "artists": "Groove Armada"
+          "id": "3A0EExIejKgOgPtaPv64oM",
+          "name": "Hood Anthem",
+          "artists": "Keke Palmer"
         },
         {
-          "id": "5c7mSazhmXqXapIY4lVjrU",
-          "name": "Same Damn Ending",
-          "artists": "Cold Hearted Faction"
+          "id": "1TTL5dsXlOPzPpMN5xnfBP",
+          "name": "CYBER",
+          "artists": "LXNGVX, Royal!"
         },
         {
-          "id": "07ZFfrWBxkBtAakBZLtnNp",
-          "name": "Play Date",
-          "artists": "Melanie Martinez"
+          "id": "02EKB0qVpG7PX4X3xSO4S8",
+          "name": "LOCKED IN (feat. Nono La Grinta)",
+          "artists": "Nemzzz, Nono La Grinta"
         },
         {
-          "id": "0aENVyYQKq7zh3zDNIeMlb",
-          "name": "Bomb (feat. Ouzii)",
-          "artists": "DEE PRODUCTION, Ouzii"
+          "id": "52a2N1oGrdAfGc6K46SDeb",
+          "name": "Jam on It - Rerecorded",
+          "artists": "Newcleus"
         },
         {
-          "id": "61S79KIVA4I9FXbnsylEHT",
-          "name": "In The Bible (with Lil Durk & Giveon)",
-          "artists": "Drake, Lil Durk, GIVĒON"
+          "id": "2I0KDNwldn2OdIJPwd0zrJ",
+          "name": "At Least I’m Hot",
+          "artists": "Reneé Rapp"
         },
         {
-          "id": "5JVsXrPUsRaxnbyJRt50a1",
-          "name": "Charlie Brown",
-          "artists": "Masego"
+          "id": "3Q37pf13WdH0XECxcq7Tob",
+          "name": "HOT TO GO!",
+          "artists": "Chappell Roan"
         },
         {
-          "id": "53E5A0U43uNx0I1tPl3Ox3",
-          "name": "billboard",
-          "artists": "NLmusic"
+          "id": "1VWiDyYTrqQhhmnWANWkFa",
+          "name": "SaWaDiKa",
+          "artists": "LISA"
         },
         {
-          "id": "2psKom4en7b9CO5l4Cigio",
-          "name": "The Sweetest Thing (I've Ever Known) - Rerecorded",
-          "artists": "Juice Newton"
+          "id": "5yvVYFDUpbnjcnRBgjwTzM",
+          "name": "Dracula (with JENNIE)",
+          "artists": "Tame Impala, JENNIE"
         },
         {
-          "id": "0AA6zq5ArZ1sSH7VIMi4NK",
-          "name": "This Is Why I'm Hot",
-          "artists": "MiMS"
+          "id": "514joG57v4yKTsfQmz7stz",
+          "name": "Janice STFU",
+          "artists": "Drake"
         },
         {
-          "id": "02u6FGlzBXqXaDdYztkmhh",
-          "name": "HOT GIRL PROBLEMS",
-          "artists": "The Kid LAROI"
-        },
-        {
-          "id": "3SLoSFMLOb9jcMsdgyQnOJ",
-          "name": "Go Easy",
-          "artists": "Dua Lipa"
-        },
-        {
-          "id": "33rX9JMPuR0drLx9LI3gOA",
-          "name": "EL BADLA WEL FOSTAN",
-          "artists": "abulhawa"
-        },
-        {
-          "id": "70cHKK8bHAfJrOGVnfRG9J",
-          "name": "Nicole Kidman",
+          "id": "6U9VpmP3dEinuezxCJ2Zg9",
+          "name": "Ain't In LA",
           "artists": "ADÉLA"
         },
         {
-          "id": "53iuhJlwXhSER5J2IYYv1W",
-          "name": "The Fate of Ophelia",
-          "artists": "Taylor Swift"
+          "id": "6DgMjSTiKodctEfV68Azlf",
+          "name": "Met my match",
+          "artists": "Say Now"
         },
         {
-          "id": "1DwscornXpj8fmOmYVlqZt",
-          "name": "Stateside + Zara Larsson",
-          "artists": "PinkPantheress, Zara Larsson"
+          "id": "7aYGCP34Xo6XujY7Ix1DxB",
+          "name": "Girl Like Me",
+          "artists": "PinkPantheress"
         },
         {
-          "id": "55pBIZO1cqoldeqpp5WR7H",
-          "name": "the cure",
-          "artists": "Olivia Rodrigo"
-        },
-        {
-          "id": "7qjZnBKE73H4Oxkopwulqe",
-          "name": "back to friends",
+          "id": "0TFTAtCYhp2tQ9KcJIZb55",
+          "name": "undressed",
           "artists": "sombr"
         },
         {
-          "id": "4QR40LqFAbMdabh4AoZJGZ",
-          "name": "Bad Angel (with LISA)",
-          "artists": "Anyma, LISA"
+          "id": "2XUx8PCXGpP1XhZJMGiUol",
+          "name": "Chest Pain (I Love)",
+          "artists": "Malcolm Todd"
         },
         {
-          "id": "7KNmIjcmGJIBrhP2s5Vioe",
-          "name": "Born Again (feat. Doja Cat & RAYE)",
-          "artists": "LISA, Doja Cat, RAYE"
+          "id": "7CbYooInPAygyCwtOVkwxW",
+          "name": "thru the fog",
+          "artists": "AK!"
         },
         {
-          "id": "4YMsS8OqXICdQXF5HNUxFq",
-          "name": "make you mine",
-          "artists": "Madison Beer"
+          "id": "1ruCgTQkMd15XtEnNgCW7I",
+          "name": "Woman",
+          "artists": "Doja Cat"
         },
         {
-          "id": "2MsfodZkNfs3wMRwm1sOyy",
-          "name": "She Bugging (Whatchu Gonna Do)",
-          "artists": "Mr Flintstone, Khantrast"
+          "id": "3Xix7aR46BdcC191OLDtNQ",
+          "name": "Dandelions",
+          "artists": "Ruth B."
         },
         {
-          "id": "5wksIs3986wYGhnrdEO1TY",
-          "name": "Cuddle",
-          "artists": "Sleeping After Pills"
+          "id": "5KixcD6puS5z74OuurTnar",
+          "name": "Stake",
+          "artists": "StaJe"
         },
         {
-          "id": "4qW3BbQAwZsrnu8a3ZRdyT",
-          "name": "Self Aware",
-          "artists": "Temper City"
+          "id": "1mNnI3cJnCN6agE4LcUYxv",
+          "name": "uk",
+          "artists": "50B BOOKIE, Tnbchild"
         },
         {
-          "id": "6ZlcrIoq09FEuJsunjY7kx",
-          "name": "Dream of You",
-          "artists": "TalkinToys"
+          "id": "1eiFqMhgrrkksDeq4swiZF",
+          "name": "Nah Neh Nah",
+          "artists": "Loona, Felix Harrer, Rednex"
         },
         {
-          "id": "0qWoOHqTirzo59FQ9eoECH",
-          "name": "All I Did Was Dream of You (feat. The Marías)",
-          "artists": "beabadoobee, The Marías"
+          "id": "4DlLmE1JIEOBiB2ifKBmbh",
+          "name": "Beast In The Balance",
+          "artists": "Tenchuvanchaos"
         },
         {
-          "id": "1DpC4L3JjsGRW7y6eTHaMj",
-          "name": "Ojos Tristes (with The Marías)",
-          "artists": "Selena Gomez, benny blanco, The Marías"
+          "id": "0IoK2VSHjOuOUzWh5O6kJI",
+          "name": "NEW FLOW II",
+          "artists": "Shroom"
         },
         {
-          "id": "4E0P1xs3JNmsNr5c5nFTZJ",
-          "name": "Back To Me",
-          "artists": "The Marías"
+          "id": "4psXQLYA5iR4YyHZGAiswq",
+          "name": "But I Do",
+          "artists": "Balu Brigada"
         },
         {
-          "id": "51TCxtQ1u4Qi655ekjDCZD",
-          "name": "Feel It",
-          "artists": "d4vd"
+          "id": "75Bx7cJkWZNas8dQYW6EMU",
+          "name": "18 - English Version",
+          "artists": "melo"
         },
         {
-          "id": "4UOQgsT5Nlk6LpnI6KZAMW",
-          "name": "Unlock the Secrets of Your Heart",
-          "artists": "ABC"
+          "id": "2GB1OGmrDBZ3uQo5LIfDZn",
+          "name": "CANADA : Commentary (with Jon Nellen)",
+          "artists": "So!YoON!, Jon Nellen"
         },
         {
-          "id": "1BNkpfoVtLa5xZDloCNBle",
-          "name": "WHERE YOU AT",
-          "artists": "Cal Scruby"
+          "id": "5rMkk54SZH84hW3DFzn9f6",
+          "name": "what's up??",
+          "artists": "astrid, ISSBROKIE"
         },
         {
-          "id": "1IEC9rLQTBhZrPYLVRlS6X",
-          "name": "Wraith Talk",
-          "artists": "Tory Lanez"
+          "id": "0WWj46dMV65NwHTGfurLZJ",
+          "name": "Little Dark Age",
+          "artists": "MGMT"
         },
         {
-          "id": "6U31j1t8FfjmCcZoBxKKjP",
-          "name": "Happier Than Ever - Edit",
-          "artists": "Billie Eilish"
+          "id": "5U942DhaFYnOMcJLqyVn55",
+          "name": "Addictive Viral Top Hits",
+          "artists": "Todays Top Hits, Top Hits Today"
         },
         {
-          "id": "5sDINCczQHDsNrkV9x7pNB",
-          "name": "Cold",
-          "artists": "Maroon 5, Future"
+          "id": "6hcmhvAK3ANwSwb6g5dk10",
+          "name": "Sweater Weather",
+          "artists": "The Neighbourhood"
+        },
+        {
+          "id": "2vZ144J344l7PKndpY6MfN",
+          "name": "International Love (feat. Chris Brown)",
+          "artists": "Pitbull, Chris Brown"
+        },
+        {
+          "id": "3qKunud9sySc8qvQ3i84og",
+          "name": "Conceited",
+          "artists": "Flo Milli"
+        },
+        {
+          "id": "58BJ5oUPX5ST2pjCtOSMkk",
+          "name": "Money Calling (feat. RAYE, Russ Millions & wewantwraiths)",
+          "artists": "Da Beatfreakz, Russ Millions, RAYE, wewantwraiths"
+        },
+        {
+          "id": "6WK9dVrRABMkUXFLNlgWFh",
+          "name": "Enjoy the Silence",
+          "artists": "Depeche Mode"
+        },
+        {
+          "id": "1RSy7B2vfPi84N80QJ6frX",
+          "name": "Blue Monday - 2016 Remaster",
+          "artists": "New Order"
+        },
+        {
+          "id": "6z3HAUZpAyJ0ctsbAwAiw3",
+          "name": "Pop Muzik",
+          "artists": "M / Robin Scott, Robin Scott"
         }
       ]
     },
@@ -228,220 +228,211 @@
       "name": "Fresh 40 · Arabic",
       "playlistId": "0ktXoiyF4EuPbuuPSFdreX",
       "playlistUrl": "https://open.spotify.com/playlist/0ktXoiyF4EuPbuuPSFdreX",
-      "trackCount": 40,
+      "trackCount": 38,
       "sources": {
-        "search": 40
+        "search": 30,
+        "artist": 8
       },
       "topArtists": [
-        "Bee Remix",
+        "Abu hayaa",
+        "Jadal",
         "Cairokee",
-        "Antoine Massaad",
-        "Tamer Ashour",
-        "Fordo",
-        "Josman",
-        "okazy",
-        "TUL8TE"
+        "حمو المرشدي",
+        "Amr Diab",
+        "Wegz",
+        "Ahmed Saad",
+        "Soulja"
       ],
       "tracks": [
         {
-          "id": "0vGAjG4vLZmyZvnCWKW0WG",
-          "name": "ايباه - ريمكس",
-          "artists": "Bee Remix"
+          "id": "7vtwLoOamUZbBWx9mwWN2w",
+          "name": "اغاني هجوله اجنبي , غربي اقلاع",
+          "artists": "Abu hayaa"
         },
         {
-          "id": "43D4HrgNzOW3DOf5Skp7wg",
-          "name": "Nesena",
-          "artists": "Cairokee"
+          "id": "4tGk0Xc3XguZCLFTYqkMJ3",
+          "name": "15 Hikaya",
+          "artists": "Soulja, هدى عربي"
         },
         {
-          "id": "37VsgPfYrfXaUonddhMKmv",
-          "name": "Ghassa",
-          "artists": "Antoine Massaad"
+          "id": "7kx7URpGGWCNlGjwXxArZB",
+          "name": "Ghazali",
+          "artists": "Elyanna"
         },
         {
-          "id": "1USbWLw8UB5MhStSAubNS9",
-          "name": "Kalmoha Anni",
-          "artists": "Tamer Ashour"
+          "id": "75QkBCdRc5DGgcyPiVSg4b",
+          "name": "FALLEN ANGEL",
+          "artists": "JENNIE"
         },
         {
-          "id": "2w6vLtkC91y4YQb3YS39le",
-          "name": "UNDECIDED",
-          "artists": "Fordo"
+          "id": "1ceSegO1qJz45FfLjkKJKR",
+          "name": "Ana Wenta",
+          "artists": "Hamza Namira"
         },
         {
-          "id": "3CwK4MqUQ8xn0NwyXRfnKD",
-          "name": "Armistice",
-          "artists": "Josman"
-        },
-        {
-          "id": "0uk7WWlKzGaQuR23PVzItw",
-          "name": "GINP",
-          "artists": "okazy, J2un"
-        },
-        {
-          "id": "6sACI6FLN0fX29yTCfdtdZ",
-          "name": "Sebeeny",
-          "artists": "TUL8TE"
-        },
-        {
-          "id": "3bmpXHVie1GTy37OkXJ7Vc",
-          "name": "2.0",
-          "artists": "BTS"
-        },
-        {
-          "id": "0exlSI3rubhiUsqJW8zn5S",
-          "name": "Coast To Coast",
-          "artists": "Maz B"
-        },
-        {
-          "id": "09dY8fITZvIQ4eoDEMm26Y",
-          "name": "Arm Candy",
-          "artists": "Chrissy"
-        },
-        {
-          "id": "1WcGJSwCYONtBXGQr2Pxqk",
-          "name": "2025",
-          "artists": "Denzel Snake"
-        },
-        {
-          "id": "6myxM2DD4cw1vfUFzGmVMO",
-          "name": "Text Me",
-          "artists": "Jack Murnin"
-        },
-        {
-          "id": "4pDzBkj3rIZyCbVbk41Kbt",
-          "name": "Kabd Alana",
-          "artists": "Khalid Al Buraik"
-        },
-        {
-          "id": "266auCoYMnBNt2DDi3gByB",
-          "name": "خبروه",
-          "artists": "Khaled Abdul Rahman"
-        },
-        {
-          "id": "7jnd0lUhzAFVvEdkt5yrAe",
-          "name": "مكس خليجي - Acoustic Version",
-          "artists": "الزمن الجميل"
-        },
-        {
-          "id": "5yySY7JLoGYfB5ByebuG77",
-          "name": "Anak Tkhaleet",
-          "artists": "Naif Al Badr"
-        },
-        {
-          "id": "0doV1IQwKHcjQPOynrbgH9",
-          "name": "MASKARA / مسكرة",
-          "artists": "Saint Levant, Mohammed Assaf"
-        },
-        {
-          "id": "1McVvMN7yYTseeRYCNV8bL",
-          "name": "Levantate",
-          "artists": "Eric Joel & Yohaira"
-        },
-        {
-          "id": "4SKNm1EtLWaEycfRTokxBj",
-          "name": "Loco por Ti Jesús",
-          "artists": "Vino Nuevo Oficial"
-        },
-        {
-          "id": "2r1AOTzMMk8q8BIYtPunBi",
-          "name": "Yumain O Leila",
+          "id": "71NYhZdJbCeAE2w53NJgRb",
+          "name": "Hamm O Bala",
           "artists": "Jadal"
         },
         {
-          "id": "3u4Bs1JcVNrTfrckWWMVsr",
-          "name": "Kasi",
-          "artists": "Luay Hijazeen"
+          "id": "41QGGNHeeVblgbfAPWi2nF",
+          "name": "Me Levante Corrido VeVo",
+          "artists": "JFonse"
         },
         {
-          "id": "3RuWfEaCNaU63WnRqmZbNi",
-          "name": "Queen of the Underground",
-          "artists": "Flunk"
+          "id": "5JtRiVuQRKqoEfueP1FVvU",
+          "name": "ليلى - كايروكي من الاستوديو",
+          "artists": "Cairokee"
         },
         {
-          "id": "5x83cAFPqTeugnaCILS4hW",
-          "name": "Recht kommt (K.O... in KA)",
+          "id": "4xSmsihDhLmXNkA7ZBmXJZ",
+          "name": "Recht kommt (K.O... in KA) - Cleaned Version",
           "artists": "POL1Z1STENS0HN a.k.a. Jan Böhmermann, Justice"
         },
         {
-          "id": "1tlmuUeTOItH2jLZC3dp7g",
-          "name": "Adagio's Founder Tribute",
-          "artists": "Adagio"
+          "id": "1iGDL5iWJlYNuDryJUwf7q",
+          "name": "Down On The Beat",
+          "artists": "Ren, Viktus"
         },
         {
-          "id": "0CctU1GsP6maUfLvdaamj9",
-          "name": "SOVEREIGN",
-          "artists": "RVKN"
+          "id": "3tV4AhYKMKNaRN6s0Gp7HP",
+          "name": "RADI",
+          "artists": "Touch, SMOKAHOLIC"
         },
         {
-          "id": "6glykQmkaWREO1ilhFDh7k",
-          "name": "dudka beat",
-          "artists": "фрози, whyslow"
+          "id": "6RmmmaAr4yQfKVsAyt7dE3",
+          "name": "Intro",
+          "artists": "TheVill"
         },
         {
-          "id": "0DfpLTGoLeQAU8zj4La5Jf",
-          "name": "7azeen Elwat (Saudi) - Rap Shar3 - Live",
-          "artists": "Rap Shar3, Djmubarak"
+          "id": "3cNaJRabz1ofbDsBtu5BBI",
+          "name": "Hometeam",
+          "artists": "SYRE"
         },
         {
-          "id": "3IrZDPYxKPIkt3PWNDZ61p",
-          "name": "THEY DONT SEE MY PAIN",
-          "artists": "JayDonn"
+          "id": "5e2B0cQ76QlP0QjD05Ifu4",
+          "name": "TTH",
+          "artists": "777YM"
         },
         {
-          "id": "5SP64ebRYP51bEtWn2EDyH",
-          "name": "BAD NEWS",
-          "artists": "Boohavinn"
+          "id": "38ILAYdPKbQJPabFA4NLPR",
+          "name": "Maghreb Soul",
+          "artists": "Schwarz Rot Atemgold 09"
         },
         {
-          "id": "5kmhhnHlXNtiNQujlAaAfE",
-          "name": "Al Rap الراب",
-          "artists": "MASHREX, AmeerMashhour, 2fitch, Alyoung, Rander, Big A"
+          "id": "5C5BsmmYhR8pPXKJdQ4P5g",
+          "name": "أهلاً بالخليج (أغنية خليجي 27 الرسمية)",
+          "artists": "Saudi2027, Sultan Al Murshed"
         },
         {
-          "id": "7MgVVRghmvswcmFVoan6Ym",
-          "name": "لك اماني",
-          "artists": "BDR, DEE PRODUCTION"
+          "id": "0XiDvMTrga4bMvCdrhGTmm",
+          "name": "غريبه - ريمكس",
+          "artists": "رؤوف العرفي, أسماء سليم"
         },
         {
-          "id": "4UivFE1KillNRZ3SXJYRiQ",
-          "name": "Rack It Up (A Cappella)",
-          "artists": "Quay-Li"
+          "id": "6Y4TawCb0a0We0Ui7eNQHm",
+          "name": "شقا",
+          "artists": "Hleem Taj Alser"
         },
         {
-          "id": "4n61T5s40VmQdAasVEGFCs",
-          "name": "Cobra Pretty",
-          "artists": "Valerieblud, Kira7"
+          "id": "3hL4xKVCIqWFSj4FLXh8ls",
+          "name": "Lageitak ( New Version )",
+          "artists": "Diana Haddad"
         },
         {
-          "id": "56zevNb53xLMwZGRWfGfSi",
-          "name": "Checkmate (Smooth)",
-          "artists": "Offset"
+          "id": "7JnwBovket1IigDPRkpzfu",
+          "name": "Thorns",
+          "artists": "Lara Buchanan"
         },
         {
-          "id": "4kmWkoE7csW6LW6uZdrrRE",
-          "name": "Molotof",
-          "artists": "Hleem Taj Alser, AlOo"
+          "id": "3ibJQkUD3EPvqQCgVWvNhr",
+          "name": "Enty",
+          "artists": "Saad Lamjarred"
         },
         {
-          "id": "4mXaqUDh3iEZHhXMEO2qkq",
-          "name": "Habbatal Aheb",
-          "artists": "Elissa"
+          "id": "7dSuejOoW3Xt1IG9lfGoWp",
+          "name": "PAID THE PRICE",
+          "artists": "Jay Starr"
         },
         {
-          "id": "5EkVQLvxdG4fcFG0JHHniA",
-          "name": "Somebody Who Looks Like You",
-          "artists": "Donzell Taggart"
+          "id": "62xOH1E1mrIjYysdij2ZTq",
+          "name": "Sad Wa Hasaif",
+          "artists": "Marwan Fagi"
         },
         {
-          "id": "1vuF5P2bL3hLRqcrMXZwNW",
-          "name": "ابوقكم (feat. ADEE)",
-          "artists": "DEE PRODUCTION, ADEE"
+          "id": "66RrhXCEciI6PoAMRP30k0",
+          "name": "Khalas Al Waqt",
+          "artists": "Saad Ramadan"
         },
         {
-          "id": "3WR4N1hhuh1VwxrxROGBob",
-          "name": "ليوا (feat. DEE PRODUCTION & Kla Kla)",
-          "artists": "74 Original Suppa, DEE PRODUCTION, Kla Kla"
+          "id": "7tQxEN6xSkPvnL1kPFB9Bj",
+          "name": "Never Going Back!",
+          "artists": "Phoebe Bridgers"
+        },
+        {
+          "id": "6EC5hHjYlwVmj8cpjSjJWA",
+          "name": "Deuces Remix (feat. Drake, T.I., Kanye West, Fabolous, Rick Ross & André 3000)",
+          "artists": "Chris Brown, Drake, T.I., Kanye West, Fabolous, Rick Ross, André 3000"
+        },
+        {
+          "id": "1Zmrw5oVwBk8JSMols6Ihw",
+          "name": "اخوك جايبها م الصفر",
+          "artists": "حمو المرشدي"
+        },
+        {
+          "id": "2wBWtiIjpbKjIZGHHi00WY",
+          "name": "Getlak",
+          "artists": "Amr Diab"
+        },
+        {
+          "id": "55edd3SDyaoCC8pZ9xhwFz",
+          "name": "Men Gheir Kalam",
+          "artists": "TUL8TE"
+        },
+        {
+          "id": "2rc9bqGbOob4s0wcPUWK6b",
+          "name": "El Hazz",
+          "artists": "Wegz"
+        },
+        {
+          "id": "0fHBJnmzWkOhfkbKGBTVlW",
+          "name": "بخاف من مسلسل سيد الناس",
+          "artists": "Ahmed Saad"
+        },
+        {
+          "id": "26xi75iYgDA3GSZCyYK2UG",
+          "name": "اغاني هجوله .غربي اقلاع",
+          "artists": "Abu hayaa"
+        },
+        {
+          "id": "4M6vHSwn3CZ3tJUrVCwpma",
+          "name": "Al Tobah",
+          "artists": "Jadal"
+        },
+        {
+          "id": "4fxldwxdslbbrh9ZOwQCO5",
+          "name": "الولا حمو جه",
+          "artists": "حمو المرشدي"
+        },
+        {
+          "id": "4sq8gdPwKqBlFCJ8uy9LkZ",
+          "name": "El Alwan",
+          "artists": "Amr Diab"
+        },
+        {
+          "id": "6gjUxA4kTiQadHyRvCyD0Q",
+          "name": "Mot Leh",
+          "artists": "Cairokee, Sary Hany"
+        },
+        {
+          "id": "1Q1BtmfMhRbzZ6uPV3Xk1r",
+          "name": "Bad Days",
+          "artists": "Wegz"
+        },
+        {
+          "id": "1xLe3JJ1FPcFU6jZU9WcPE",
+          "name": "طيبة تاني لأ - من فيلم طلقني",
+          "artists": "Ahmed Saad, Karim Mahmoud Abdelaziz"
         }
       ]
     },
@@ -452,365 +443,365 @@
       "playlistUrl": "https://open.spotify.com/playlist/5bJOymtpZCIr9qjEY90fMl",
       "trackCount": 40,
       "sources": {
-        "search": 31,
-        "artist": 9
+        "search": 26,
+        "artist": 14
       },
       "topArtists": [
+        "Con Ech Xanh",
         "Laufey",
-        "Chase Atlantic",
-        "wither",
-        "Central Cee",
-        "Roblox Songs By Supatra & Lung$",
-        "Pucho",
-        "earfzilla",
-        "Olivia Dean"
+        "Viralnoise",
+        "Olivia Dean",
+        "LATIN MAFIA",
+        "The Second Voice",
+        "Nakama",
+        "h6itam"
       ],
       "tracks": [
         {
-          "id": "0UqHzMvRQnaOXEPKgFVhxN",
-          "name": "Madwoman",
+          "id": "2Qc3oA5t05uhbCc7X1mZnF",
+          "name": "Unexpected Viral Video Story",
+          "artists": "Con Ech Xanh"
+        },
+        {
+          "id": "4nwjvcUjV7cexhwA40Bh5i",
+          "name": "Lover Girl",
           "artists": "Laufey"
         },
         {
-          "id": "2iOKMCvIUuekNonIJHDDKi",
-          "name": "WHEREVER YOU ARE",
-          "artists": "Chase Atlantic"
+          "id": "1r5pHkAEoGNGgVk9x3KyEx",
+          "name": "Unexpected Realizationz",
+          "artists": "Viralnoise, Sean Duff"
         },
         {
-          "id": "2MSj7Gd561Ja8Bb6tumTAk",
-          "name": "IMITADORA FUNK - Slowed",
-          "artists": "wither, zhyar"
-        },
-        {
-          "id": "4pftaoQbbheCXSdleWIeDK",
-          "name": "GBP (feat. 21 Savage)",
-          "artists": "Central Cee, 21 Savage"
-        },
-        {
-          "id": "4ExzJp2wYKB0EJNn7h1Xfl",
-          "name": "When I say the wrong way.\"Unexpected Tap Dance:SUP",
-          "artists": "Roblox Songs By Supatra & Lung$"
-        },
-        {
-          "id": "0nbjyJjpjkl75GvnPAEt3L",
-          "name": "NON MI INNAMORERÓ",
-          "artists": "Pucho, Mia, Cristy"
-        },
-        {
-          "id": "6fuVQuXh7Bq4eMKUT994dd",
-          "name": "vintage vuitton",
-          "artists": "earfzilla"
-        },
-        {
-          "id": "6sGIMrtIzQjdzNndVxe397",
-          "name": "So Easy (To Fall In Love)",
+          "id": "7gKxCvTDWwV9wBhdeBbr3l",
+          "name": "Nice To Each Other",
           "artists": "Olivia Dean"
         },
         {
-          "id": "3d01i3SY3cZWosiiUP6XlO",
-          "name": "NATIONAL GEOGRAPHIC!",
-          "artists": "Mayce Tomlin"
+          "id": "5B579RUazOpBcuxjTZWnMs",
+          "name": "Te Estoy Correteando",
+          "artists": "LATIN MAFIA, Fred again.."
         },
         {
-          "id": "50Rb6alaDZvC0ZTm3CfVXo",
-          "name": "عشان بحبك",
-          "artists": "Amr Mostafa, حمو المرشدي, Wezza Montaser"
+          "id": "3Ggrf13afYb41oxbnpafPR",
+          "name": "LET ME BE",
+          "artists": "The Second Voice"
         },
         {
-          "id": "2lTm559tuIvatlT1u0JYG2",
-          "name": "BAILE INoLVIDABLE",
+          "id": "094IjHeVUviN4aBnSXYsuj",
+          "name": "DIA DELÍCIA",
+          "artists": "Nakama, ΣP"
+        },
+        {
+          "id": "0Wms5IftbzNzmrAyXx4A33",
+          "name": "MONTAGEM ALQUIMIA",
+          "artists": "h6itam, n7san7os, Mc Menor Do Alvorada"
+        },
+        {
+          "id": "3htoQPC7v5x04gWCQz1y2S",
+          "name": "WRONG",
+          "artists": "Chris Grey"
+        },
+        {
+          "id": "3sK8wGT43QFpWrvNQsrQya",
+          "name": "DtMF",
           "artists": "Bad Bunny"
         },
         {
-          "id": "1YW3R3FQErby9pVeEJENKX",
-          "name": "ALT POP",
-          "artists": "Chad Kowal"
+          "id": "4ZjAfdKKRfibE5gVDkDCWs",
+          "name": "LEGACY",
+          "artists": "PIXY"
         },
         {
-          "id": "00meonIF1VYLe1eTcx3w9e",
-          "name": "NOBLE (with The Kid LAROI)",
-          "artists": "F3miii, The Kid LAROI"
+          "id": "05uDwnKRAq49VpJ5bQxVej",
+          "name": "Brooklyn Cowboy",
+          "artists": "PHNK"
         },
         {
-          "id": "0ytgwF282jWaH1rtTsJMgc",
-          "name": "Sabbath Deep Cuts",
-          "artists": "Jake Whiskin"
-        },
-        {
-          "id": "0z85gew8SrMCbKobMWvSCL",
-          "name": "Raya - Slowed",
-          "artists": "Zericxxn"
-        },
-        {
-          "id": "1BoDSjzUW6Bjf8JjHmY6D2",
-          "name": "FUNK ABNORMAL - SLOWED",
-          "artists": "DJ V12, SXID"
-        },
-        {
-          "id": "612Hi6h238DyE7nEqr1Ui2",
-          "name": "Klash Cypher (New Seen)",
-          "artists": "Klash"
-        },
-        {
-          "id": "0ux9ahOLCr8BVREw1637ss",
-          "name": "Supreme",
-          "artists": "Afroto, حمو المرشدي, Coolpix"
-        },
-        {
-          "id": "1SNR2W5CqpKswsnJ8r0dSz",
-          "name": "I Climbed out My Head - Nola Bounce Remix",
-          "artists": "MXTrk"
-        },
-        {
-          "id": "5ZLUm9eab8y3tqQ1OhQSHI",
-          "name": "Abracadabra",
-          "artists": "Lady Gaga"
-        },
-        {
-          "id": "7B4ah84D3y1KvVVhePynPm",
-          "name": "LUMINOUS - Slowed",
-          "artists": "PHNKR, dnvn, Phonk King"
-        },
-        {
-          "id": "0lqi5RdOSYvYlNlG7lfzdY",
-          "name": "FAR AWAY",
-          "artists": "VERTYGO"
-        },
-        {
-          "id": "2lsOYw7k6kxj0OURBF2iyo",
-          "name": "Deep Blue Reflections",
-          "artists": "Aqua Scholar, Mey Andog, Sonic Strokes"
-        },
-        {
-          "id": "6yrZoKcoa7EIx7e7uCCmPW",
-          "name": "Nano",
-          "artists": "TUL8TE, Saint Levant"
-        },
-        {
-          "id": "78rirliAh01IX4a9sdNhIC",
-          "name": "FEM&M ANFEM",
-          "artists": "FEM&M"
-        },
-        {
-          "id": "5zE2NfNO04DYlvdUrp4tQk",
-          "name": "worry - Slowed",
-          "artists": "LONOWN, riserayss"
-        },
-        {
-          "id": "3U72i3Pi8spLaHHDH3O0kf",
-          "name": "Nobody Somebody Anybody",
-          "artists": "Blakhat"
-        },
-        {
-          "id": "3fDTzkvrOo5xQIO480Qmsb",
-          "name": "Suicide Doors",
-          "artists": "Lil Uzi Vert"
-        },
-        {
-          "id": "6unbPzLo3G5j6XCrgJbJyG",
-          "name": "pop it",
-          "artists": "Gunna"
-        },
-        {
-          "id": "3BntzKsnLf2pc0dsvE3Zav",
-          "name": "Bad Dreams",
-          "artists": "Teddy Swims"
-        },
-        {
-          "id": "4pwJ6OujVQL3IpCr8KeXIg",
-          "name": "Nobody New",
-          "artists": "The Marías"
-        },
-        {
-          "id": "6iU8LE4QWwIANfmSfP9LTQ",
-          "name": "Ordinary, Extraordinary",
-          "artists": "Ghostly Kisses"
-        },
-        {
-          "id": "0oJIBXEgDfjm5ZrRHClynh",
-          "name": "Sent From Above",
+          "id": "5Ij2rHvymdJwxs5B8Bi21I",
+          "name": "Medusa",
           "artists": "Zak Azoury"
         },
         {
-          "id": "5UDv726vPnY2diGOkY1DkS",
-          "name": "Where Have You Been (Orchestra)",
-          "artists": "Lune, mikeeysmind, Unjaps"
+          "id": "4NiSSIrUefyxvwYEEH1CQK",
+          "name": "Ride or Die, Pt. 2",
+          "artists": "Sevdaliza, Villano Antillano, Tokischa"
         },
         {
-          "id": "2NJWnWLYTeZeCQfvcn4Dga",
-          "name": "I'M A BLACKHOLE (STAR)",
-          "artists": "Odetari"
+          "id": "4jyyma8YdFC4S4llusSFRu",
+          "name": "butterflies.",
+          "artists": "Brent Faiyaz"
         },
         {
-          "id": "2yWlGEgEfPot0lv3OAjuG3",
-          "name": "Just Keep Watching (From F1® The Movie)",
-          "artists": "Tate McRae, F1 The Album"
+          "id": "1OWBh1eVxUdA1Z6UA8r4nh",
+          "name": "the feeling",
+          "artists": "Steve Lacy"
         },
         {
-          "id": "3QqONU0GW4byIClquChyf0",
-          "name": "Never Let Me Down Again",
-          "artists": "Depeche Mode"
+          "id": "1aXLwQcE70KET9Qc0wdURd",
+          "name": "La Cheyenne",
+          "artists": "El De Las R's"
         },
         {
-          "id": "1NKhUxMfZMfDYfPGaWenLk",
-          "name": "SEM DEMORA - Slowed",
-          "artists": "Dj Samir, MXXNAVRA, SIXTINAGER"
+          "id": "6d3ACkFjIeLuRwIlfFhGBH",
+          "name": "TOO CLOSE",
+          "artists": "VERTYGO"
         },
         {
-          "id": "56aKrg5BYm9umhIjhvlpGL",
-          "name": "Void's Verse",
-          "artists": "Nahh Chill, Aqua Scholar"
+          "id": "0Vuktzz3NuWpdpz8uSc3xx",
+          "name": "MONTAGEM VAZIO",
+          "artists": "Wendeng Music, MC LONE, Phonk King"
         },
         {
-          "id": "36HPG2G4BEo9lFQ9lqQleU",
-          "name": "Blue Skies and Gentle Winds",
+          "id": "6sTlzpJaFGkFQ4BNccmbW9",
+          "name": "Folded",
+          "artists": "Kehlani"
+        },
+        {
+          "id": "2dzFuoEjWjQehKsw4i3iKR",
+          "name": "deep cuts",
+          "artists": "lusions"
+        },
+        {
+          "id": "3jEJF5Lf67b3MBuqofHDrk",
+          "name": "QUANTUM",
+          "artists": "PHNKR, dnvn, Phonk King"
+        },
+        {
+          "id": "0aDBnIiiwctQRHnjxqF0JC",
+          "name": "Red Pill Bark",
+          "artists": "UGLYpupPEZ"
+        },
+        {
+          "id": "0FIDCNYYjNvPVimz5icugS",
+          "name": "Timeless (feat Playboi Carti)",
+          "artists": "The Weeknd, Playboi Carti"
+        },
+        {
+          "id": "6UeSC8jEhf9XmUL8EX2rni",
+          "name": "FIRESTARTER",
+          "artists": "K/DA, League of Legends, i-dle, Mimi Webb, Sophie Powers, MIYEON, SOYEON"
+        },
+        {
+          "id": "16AQCWJjRFduEZxOCIlZfn",
+          "name": "The Duke",
+          "artists": "The Chemical Brothers"
+        },
+        {
+          "id": "45VAehAOjOWbZ4XdyYAKEl",
+          "name": "El Shai Ya Baba",
+          "artists": "Wegz"
+        },
+        {
+          "id": "59Kaq2i1seEGoEADarXd3z",
+          "name": "Ghetto - Remix",
+          "artists": "MXTrk"
+        },
+        {
+          "id": "2T3vYzsy7BuHDR8bhwxyIp",
+          "name": "addiction",
+          "artists": "LONOWN, Asenssia"
+        },
+        {
+          "id": "3s2YCL5LHLzXWbw7ezQru3",
+          "name": "Know My Name",
+          "artists": "True Damage, League of Legends, Sofía Reyes, VIC MENSA, Coco Jones, SOYEON, i-dle"
+        },
+        {
+          "id": "5Qq9uvUXZU5zNDh0MlkBu8",
+          "name": "Fantastic - from the series Arcane League of Legends",
+          "artists": "King Princess, Arcane, League of Legends"
+        },
+        {
+          "id": "3ptVro4saZIK2M6J8fIoEg",
+          "name": "Khatfoony",
+          "artists": "Amr Diab, Orange, Jana Diab"
+        },
+        {
+          "id": "0XCOl2znGgNjWQwdHAXp3K",
+          "name": "still damp",
+          "artists": "Anders Falkvard, Aqua Scholar"
+        },
+        {
+          "id": "032fV3ofREzk9og1QRrb6R",
+          "name": "STOLEN TIME",
+          "artists": "The Broken Farther"
+        },
+        {
+          "id": "4h3tY2zV4easaHEAbHVmgj",
+          "name": "Blood In Your Eyes (from GTAVI: The Album)",
+          "artists": "Tove Lo, Grand Theft Auto VI"
+        },
+        {
+          "id": "1nhVDMBQl3C7HHSNqaHKAC",
+          "name": "Radiant Oceans",
           "artists": "Sonic Strokes, Nahh Chill, Aqua Scholar"
+        },
+        {
+          "id": "7so0lgd0zP2Sbgs2d7a1SZ",
+          "name": "Die With A Smile",
+          "artists": "Lady Gaga, Bruno Mars"
+        },
+        {
+          "id": "1UymCJrYWtsFFg70YUvh6K",
+          "name": "Superscar",
+          "artists": "ADÉLA"
+        },
+        {
+          "id": "5Dqik1P9toCJTLj5rEm78s",
+          "name": "West End Girls",
+          "artists": "Pet Shop Boys"
+        },
+        {
+          "id": "2TaiOAnrDciqiFVBUOkE8U",
+          "name": "Unexpected Love:I Can't Let Go",
+          "artists": "iluv_me"
         }
       ]
     }
   ],
   "playlistId": "1B0dTRgQLHQL4IywpaUHO0",
   "playlistUrl": "https://open.spotify.com/playlist/1B0dTRgQLHQL4IywpaUHO0",
-  "trackCount": 120,
+  "trackCount": 118,
   "sources": {
     "english": 40,
-    "arabic": 40,
+    "arabic": 38,
     "random": 40
   },
   "topArtists": [
-    "Vella Volt",
-    "A$AP Ferg",
     "MXTrk",
-    "Abdul Majeed Abdullah",
-    "Khesari Lal Yadav",
-    "Chris Brown",
-    "Micah Palace",
-    "Groove Armada",
-    "Bee Remix",
+    "Casualty",
+    "Klash",
+    "Stray Kids",
+    "Soulja",
+    "Keke Palmer",
+    "LXNGVX",
+    "Nemzzz",
+    "Abu hayaa",
+    "Jadal",
     "Cairokee",
-    "Antoine Massaad",
-    "Tamer Ashour"
+    "حمو المرشدي"
   ],
   "tracks": [
     {
-      "id": "6v2p6SNP7HMLlQThb7L20m",
-      "name": "Titanium Tint",
-      "artists": "Vella Volt"
-    },
-    {
-      "id": "11BIoKDpTJHX5mZt6p566h",
-      "name": "New Level (feat. Future)",
-      "artists": "A$AP Ferg, Future"
-    },
-    {
-      "id": "1pme6sKmgi6faqlP2Vp30v",
-      "name": "Don't Hide - Remix",
+      "id": "2orZCk5iyFzTn39UEWHHwX",
+      "name": "I Kissed a Girl - House Remix",
       "artists": "MXTrk"
     },
     {
-      "id": "12ZRDRSatwJO5hiV4rsHLS",
-      "name": "MitghayerAlai",
-      "artists": "Abdul Majeed Abdullah"
+      "id": "6S8BzxouOH9ij9h3IIhnJ8",
+      "name": "LOCK IN. (song wars freestyle.)",
+      "artists": "Casualty"
     },
     {
-      "id": "7GoENksd36YoAvnXymU3au",
-      "name": "Paatar Paatar Piyawa Ke - From \"Jaanam\"",
-      "artists": "Khesari Lal Yadav, Kalpana Patowary"
+      "id": "7paqmrCBmNEM6frYHCd8GL",
+      "name": "Armalat Al-Alpha",
+      "artists": "Klash"
     },
     {
-      "id": "1Jz1yhcPm1Yt6aoed3zact",
-      "name": "Go Crazy (Remix) (feat. Young Thug, Future, Lil Durk & Latto)",
-      "artists": "Chris Brown, Future, Latto, Young Thug, Lil Durk"
+      "id": "62xU1NllqWBCbkZFTXEqzF",
+      "name": "CEREMONY",
+      "artists": "Stray Kids"
     },
     {
-      "id": "6IHieEYYI6rLVrHYoda4Sg",
-      "name": "2009",
-      "artists": "Micah Palace"
+      "id": "1Eb7vspAiXYvlwtFCTY0JK",
+      "name": "Donia",
+      "artists": "Soulja"
     },
     {
-      "id": "2yWyFT6bW1Rd9cjVvYi4v8",
-      "name": "Superstylin'",
-      "artists": "Groove Armada"
+      "id": "3A0EExIejKgOgPtaPv64oM",
+      "name": "Hood Anthem",
+      "artists": "Keke Palmer"
     },
     {
-      "id": "5c7mSazhmXqXapIY4lVjrU",
-      "name": "Same Damn Ending",
-      "artists": "Cold Hearted Faction"
+      "id": "1TTL5dsXlOPzPpMN5xnfBP",
+      "name": "CYBER",
+      "artists": "LXNGVX, Royal!"
     },
     {
-      "id": "07ZFfrWBxkBtAakBZLtnNp",
-      "name": "Play Date",
-      "artists": "Melanie Martinez"
+      "id": "02EKB0qVpG7PX4X3xSO4S8",
+      "name": "LOCKED IN (feat. Nono La Grinta)",
+      "artists": "Nemzzz, Nono La Grinta"
     },
     {
-      "id": "0aENVyYQKq7zh3zDNIeMlb",
-      "name": "Bomb (feat. Ouzii)",
-      "artists": "DEE PRODUCTION, Ouzii"
+      "id": "52a2N1oGrdAfGc6K46SDeb",
+      "name": "Jam on It - Rerecorded",
+      "artists": "Newcleus"
     },
     {
-      "id": "61S79KIVA4I9FXbnsylEHT",
-      "name": "In The Bible (with Lil Durk & Giveon)",
-      "artists": "Drake, Lil Durk, GIVĒON"
+      "id": "2I0KDNwldn2OdIJPwd0zrJ",
+      "name": "At Least I’m Hot",
+      "artists": "Reneé Rapp"
     },
     {
-      "id": "5JVsXrPUsRaxnbyJRt50a1",
-      "name": "Charlie Brown",
-      "artists": "Masego"
+      "id": "3Q37pf13WdH0XECxcq7Tob",
+      "name": "HOT TO GO!",
+      "artists": "Chappell Roan"
     },
     {
-      "id": "53E5A0U43uNx0I1tPl3Ox3",
-      "name": "billboard",
-      "artists": "NLmusic"
+      "id": "1VWiDyYTrqQhhmnWANWkFa",
+      "name": "SaWaDiKa",
+      "artists": "LISA"
     },
     {
-      "id": "2psKom4en7b9CO5l4Cigio",
-      "name": "The Sweetest Thing (I've Ever Known) - Rerecorded",
-      "artists": "Juice Newton"
+      "id": "5yvVYFDUpbnjcnRBgjwTzM",
+      "name": "Dracula (with JENNIE)",
+      "artists": "Tame Impala, JENNIE"
     },
     {
-      "id": "0AA6zq5ArZ1sSH7VIMi4NK",
-      "name": "This Is Why I'm Hot",
-      "artists": "MiMS"
+      "id": "514joG57v4yKTsfQmz7stz",
+      "name": "Janice STFU",
+      "artists": "Drake"
     },
     {
-      "id": "02u6FGlzBXqXaDdYztkmhh",
-      "name": "HOT GIRL PROBLEMS",
-      "artists": "The Kid LAROI"
-    },
-    {
-      "id": "3SLoSFMLOb9jcMsdgyQnOJ",
-      "name": "Go Easy",
-      "artists": "Dua Lipa"
-    },
-    {
-      "id": "33rX9JMPuR0drLx9LI3gOA",
-      "name": "EL BADLA WEL FOSTAN",
-      "artists": "abulhawa"
-    },
-    {
-      "id": "70cHKK8bHAfJrOGVnfRG9J",
-      "name": "Nicole Kidman",
+      "id": "6U9VpmP3dEinuezxCJ2Zg9",
+      "name": "Ain't In LA",
       "artists": "ADÉLA"
     },
     {
-      "id": "53iuhJlwXhSER5J2IYYv1W",
-      "name": "The Fate of Ophelia",
-      "artists": "Taylor Swift"
+      "id": "6DgMjSTiKodctEfV68Azlf",
+      "name": "Met my match",
+      "artists": "Say Now"
     },
     {
-      "id": "1DwscornXpj8fmOmYVlqZt",
-      "name": "Stateside + Zara Larsson",
-      "artists": "PinkPantheress, Zara Larsson"
+      "id": "7aYGCP34Xo6XujY7Ix1DxB",
+      "name": "Girl Like Me",
+      "artists": "PinkPantheress"
     },
     {
-      "id": "55pBIZO1cqoldeqpp5WR7H",
-      "name": "the cure",
-      "artists": "Olivia Rodrigo"
-    },
-    {
-      "id": "7qjZnBKE73H4Oxkopwulqe",
-      "name": "back to friends",
+      "id": "0TFTAtCYhp2tQ9KcJIZb55",
+      "name": "undressed",
       "artists": "sombr"
+    },
+    {
+      "id": "2XUx8PCXGpP1XhZJMGiUol",
+      "name": "Chest Pain (I Love)",
+      "artists": "Malcolm Todd"
+    },
+    {
+      "id": "7CbYooInPAygyCwtOVkwxW",
+      "name": "thru the fog",
+      "artists": "AK!"
+    },
+    {
+      "id": "1ruCgTQkMd15XtEnNgCW7I",
+      "name": "Woman",
+      "artists": "Doja Cat"
+    },
+    {
+      "id": "3Xix7aR46BdcC191OLDtNQ",
+      "name": "Dandelions",
+      "artists": "Ruth B."
+    },
+    {
+      "id": "5KixcD6puS5z74OuurTnar",
+      "name": "Stake",
+      "artists": "StaJe"
+    },
+    {
+      "id": "1mNnI3cJnCN6agE4LcUYxv",
+      "name": "uk",
+      "artists": "50B BOOKIE, Tnbchild"
     }
   ]
 }
